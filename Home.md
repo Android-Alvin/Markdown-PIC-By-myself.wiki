@@ -1,5 +1,6 @@
 微信自从问世以来，现在已经是民众必不可少的交流工具。微信小程序，是一种不需要下载安装就可以使用的应用软件，微信小程序的出现实现了应用触手可及的梦想，使用者只需要轻轻的扫一扫或者搜一下就可以打开应用，用户使用起来特别的方便快捷，今天就同大家一同来了解一下微信小程序未来的发展趋势和前景。
 
+<img data-original-src="//upload-images.jianshu.io/upload_images/19956127-aa0bc996cfa38e6e.jpeg" data-original-width="1200" data-original-height="754" data-original-format="image/jpeg" data-original-filesize="194786" data-image-index="1" style="cursor: zoom-in;" class="" src="//upload-images.jianshu.io/upload_images/19956127-aa0bc996cfa38e6e.jpeg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp">
 
 微信小程序发展趋势
 微信小程序的开发将实现企业和用户的更好交流，也能够大幅度增加客户的用户体验度，对企业来说，微信小程序可以带来可观的客户流量从而产生巨大的经济价值，这才是至关重要的，微信开放的功能不断增多，那么一些小程序也会不断的完善自己，开放一些功能并且不断的得到匹配，这样也就提供了更多的接口能力，从而能够方便开发者进行深度的挖掘开发；当然随着微信的发展，小程序未来将具备更多的功能，企业所能实现的功能也会随着增加，微信小程序的一些相关配套，将会更加完善微信生态系列，这也对于微信小程序的未来发展有着巨大的意义，而且对于推动微信的发展，本身就具备很多的好处。
